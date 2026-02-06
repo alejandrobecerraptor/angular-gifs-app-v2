@@ -1,0 +1,5 @@
+<div class="grid grind-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+  @for (item of gifs(); track item) {
+    <gif-list-item [imageUrl]="item.url" />
+  }
+</div>
