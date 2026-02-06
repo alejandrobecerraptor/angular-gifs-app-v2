@@ -6,9 +6,7 @@ Este proyecto esta generado con: [Angular CLI](https://angular.dev/) version 21.
 _Aplicacion desarrollada en Angular,aplicando concepto de angular moderno signals etc..._
 
 ## Demo 🎮
-_Despleegado con gihub pages, y despliegue automatico con scripts (npm run build:github)_
-
-Este es el Demo de la aplicacion, **Update[ 06/02/2026 ]** [Click Aquí](https://alejandrobecerraptor.github.io/angular-gifs-app-v2/)
+Este es el Demo de la aplicacion, **Update[ 06/02/2026 ]** [Click Aquí](https://angular-gifs-app-v2.netlify.app/)
 
 
 ## Comenzando 🚀
